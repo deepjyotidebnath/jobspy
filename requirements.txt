@@ -1,0 +1,10 @@
+streamlit
+python-jobspy
+pandas
+python-dotenv
+duckduckgo-search
+groq
+openpyxl
+requests
+beautifulsoup4
+dateparser
